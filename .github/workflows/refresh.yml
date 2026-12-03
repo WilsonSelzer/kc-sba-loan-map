@@ -32,6 +32,9 @@ jobs:
       - name: Build business profiles (website scan, domain age, Form 5500 headcount)
         run: python scripts/enrich.py
         continue-on-error: true
+      - name: Join city data (business licenses, council districts) from Open Data KC
+        run: python scripts/civic.py
+        continue-on-error: true
       - name: Commit updated data
         run: |
           git config user.name "kc-sba-bot"

@@ -2,3 +2,4 @@ pandas>=2.0
 zipcodes>=1.2
 overturemaps>=0.10
 requests>=2.31
+shapely>=2.0
